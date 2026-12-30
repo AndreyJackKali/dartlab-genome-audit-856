@@ -1,0 +1,135 @@
+{
+  "ablation": [
+    {
+      "case": "cancel_1e9_1e-7_1000s",
+      "exact_mean": 2e-08,
+      "engine_max_abs_err": 1.3200677568719057e-08,
+      "engine_rel_err_pct": 66.00338784359529,
+      "engine_mass_error": 6.60033878435953e-08,
+      "engine_weight_error": 1.7763568394002505e-15,
+      "variants": {
+        "baseline": {
+          "max_abs_err": 1.3200677568719057e-08,
+          "rel_err_pct": 66.00338784359529,
+          "mass_err": -6.60033878435953e-08
+        },
+        "fsum_only": {
+          "max_abs_err": 1.3687490952042573e-08,
+          "rel_err_pct": 68.43745476021286,
+          "mass_err": -6.843745476021286e-08
+        },
+        "rem_only": {
+          "max_abs_err": 4.0790706061724075e-10,
+          "rel_err_pct": 2.0395353030862036,
+          "mass_err": -2.039535303086194e-09
+        },
+        "rem_fsum": {
+          "max_abs_err": 2.0419848390504997e-09,
+          "rel_err_pct": 10.209924195252498,
+          "mass_err": -1.0209924195252462e-08
+        },
+        "scaled_rem_fsum": {
+          "max_abs_err": 1.102958471568947e-09,
+          "rel_err_pct": 5.514792357844735,
+          "mass_err": -5.514792357844719e-09
+        }
+      }
+    },
+    {
+      "case": "cancel_1e9_1e-6_100s",
+      "exact_mean": 2e-07,
+      "engine_max_abs_err": 1.985131572681482e-08,
+      "engine_rel_err_pct": 9.925657863407409,
+      "engine_mass_error": 9.925657863407434e-08,
+      "engine_weight_error": 1.7763568394002505e-15,
+      "variants": {
+        "baseline": {
+          "max_abs_err": 1.985131572681482e-08,
+          "rel_err_pct": 9.925657863407409,
+          "mass_err": -9.925657863407434e-08
+        },
+        "fsum_only": {
+          "max_abs_err": 1.4501156781420626e-08,
+          "rel_err_pct": 7.250578390710313,
+          "mass_err": -7.250578390710331e-08
+        },
+        "rem_only": {
+          "max_abs_err": 2.087315915906879e-09,
+          "rel_err_pct": 1.0436579579534395,
+          "mass_err": -1.0436579579534183e-08
+        },
+        "rem_fsum": {
+          "max_abs_err": 1.5780034397110556e-09,
+          "rel_err_pct": 0.7890017198555279,
+          "mass_err": -7.890017198555172e-09
+        },
+        "scaled_rem_fsum": {
+          "max_abs_err": 1.6268853771931136e-09,
+          "rel_err_pct": 0.8134426885965569,
+          "mass_err": -8.13442688596525e-09
+        }
+      }
+    },
+    {
+      "case": "cancel_1e9_0_1000s",
+      "exact_mean": 0.0,
+      "engine_max_abs_err": 1.0052602230208002e-08,
+      "engine_rel_err_pct": null,
+      "engine_mass_error": 5.0263011151039995e-08,
+      "engine_weight_error": 1.7763568394002505e-15,
+      "variants": {
+        "baseline": {
+          "max_abs_err": 1.0052602230208002e-08,
+          "rel_err_pct": null,
+          "mass_err": -5.0263011151039995e-08
+        },
+        "fsum_only": {
+          "max_abs_err": 9.98486020091409e-09,
+          "rel_err_pct": null,
+          "mass_err": -4.992430100457044e-08
+        },
+        "rem_only": {
+          "max_abs_err": 1.1061172992609034e-09,
+          "rel_err_pct": null,
+          "mass_err": 5.5305864963045166e-09
+        },
+        "rem_fsum": {
+          "max_abs_err": 1.0993063448233818e-09,
+          "rel_err_pct": null,
+          "mass_err": 5.49653172411691e-09
+        },
+        "scaled_rem_fsum": {
+          "max_abs_err": 9.055303909162573e-10,
+          "rel_err_pct": null,
+          "mass_err": 4.527651954581287e-09
+        }
+      }
+    }
+  ],
+  "star_128": [
+    {
+      "x0": 1e-320,
+      "initial_mean": 8e-323,
+      "est_hub": 0.0,
+      "est_leaf": 1.6e-322,
+      "nonzero": 127,
+      "total_nodes": 128,
+      "mass_error": 0.0,
+      "weight_error": 0.0
+    },
+    {
+      "x0": 1e-322,
+      "initial_mean": 0.0,
+      "est_hub": 0.0,
+      "est_leaf": 0.0,
+      "nonzero": 0,
+      "total_nodes": 128,
+      "mass_error": 0.0,
+      "weight_error": 0.0
+    }
+  ],
+  "causal_mislabel": {
+    "status": "ABSTAIN",
+    "reason": "invalid adjustment"
+  }
+}
